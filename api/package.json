@@ -1,0 +1,14 @@
+{
+  "name": "hazard-demo-api",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "tsx watch src/server.ts", "start": "tsx src/server.ts" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "openai": "^4.56.0"
+  },
+  "devDependencies": { "tsx": "^4.17.0", "typescript": "^5.5.4" }
+}
