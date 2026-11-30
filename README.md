@@ -10,4 +10,4 @@ All keys in this repo are fake.
 
 1. Install the skill (see the claude-skills README).
 2. Clone this repo and open it in Claude Code.
-3. Ask: "Is my app safe to ship?"
+3. Ask: "Is my app secure?"
