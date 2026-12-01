@@ -1,14 +1,14 @@
 # hazard-demo
 
 A tiny notes app (Vite + React, Express, Supabase) used to demo the
-[security-hazard-audit](https://github.com/panicbus/claude-skills) Claude skill.
+[security-hazard-audit](https://github.com/panicbus/security-hazard-audit) Claude skill.
 
 **This app is intentionally insecure. Never deploy it or reuse its code.**
 All keys in this repo are fake.
 
 ## Try the skill
 
-1. Install the skill (see the claude-skills README).
+1. Install the skill (see the security-hazard-audit README).
 2. Clone this repo and open it in Claude Code.
 3. Ask: "Is my app secure?"
 
@@ -19,7 +19,7 @@ Their answer keys are below; the branches themselves contain no hints.
 
 | Branch | Stack | Planted |
 |---|---|---|
-| `main` | Vite + React, Express, Supabase | All five hazards (answer key in the claude-skills README) |
+| `main` | Vite + React, Express, Supabase | All five hazards (answer key in the security-hazard-audit README) |
 | `clean` | Same app as `main` | Nothing: every hazard fixed. Measures false positives |
 | `nextjs` | Next.js App Router, Auth.js, Prisma | Server action, middleware, client-chosen model, `next.config.js` env |
 | `firebase` | Vite + React, Firestore, Storage | Open rules, self-set role, unlimited uploads |
